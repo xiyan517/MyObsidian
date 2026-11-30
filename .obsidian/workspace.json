@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 学习笔记/50_Bleader/01_基础知识.md",
+                "file": "7 常用命令/Conda.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01_基础知识"
+              "title": "Conda"
             }
           }
         ]
@@ -186,8 +186,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b52d7eadf4d60b96",
+  "active": "bd5c854ca4e37544",
   "lastOpenFiles": [
+    "3 学习笔记/50_Bleader/01_基础知识.md",
     "3 学习笔记/61_Cocos.md",
     "临时文件/P008-【Cocos教程】你绝对不能错过的Cocos教程！如何一个小时学会开发见缝插针-CocosCreator3.8微信小游戏｜Typescript｜TS｜抖音小游戏 p08 06-开发针的生成 [BV1KXVBzBE6t_p8].zh.srt",
     "临时文件/P007-【Cocos教程】你绝对不能错过的Cocos教程！如何一个小时学会开发见缝插针-CocosCreator3.8微信小游戏｜Typescript｜TS｜抖音小游戏 p07 05-创建针的三个位置-用来定位 [BV1KXVBzBE6t_p7].zh.srt",
