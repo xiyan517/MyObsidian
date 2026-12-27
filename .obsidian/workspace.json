@@ -15,7 +15,10 @@
               "state": {
                 "file": "3 学习笔记/40_通讯/RS-485.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "RS-485"
