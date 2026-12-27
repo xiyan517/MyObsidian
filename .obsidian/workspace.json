@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 学习笔记/40_通讯/RS-485.md",
+                "file": "3 学习笔记/40_通讯/CAN.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "RS-485"
+              "title": "CAN"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3 学习笔记/40_通讯/RS-485.md",
+                "file": "3 学习笔记/40_通讯/CAN.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,9 @@
   },
   "active": "bd5c854ca4e37544",
   "lastOpenFiles": [
-    "3 学习笔记/50_Bleader/01_基础知识.md",
     "3 学习笔记/40_通讯/RS-485.md",
+    "3 学习笔记/40_通讯/CAN.md",
+    "3 学习笔记/50_Bleader/01_基础知识.md",
     "3 学习笔记/40_通讯",
     "公司/沃德科/杂.md",
     "7 常用命令/Conda.md",
@@ -227,7 +228,6 @@
     "3 学习笔记/01_RAG/16_LangGraph.md",
     "3 学习笔记/01_RAG/14_LinkedIn Profile Scraping（网页数据爬取分析）.md",
     "3 学习笔记/01_RAG/15_Resume Parsing with LLM（文本抽取-JSON）.md",
-    "3 学习笔记/04_AIGC/01_Stable Diffusion.md",
     "3 学习笔记/04_AIGC/assets/02-upscalers.png",
     "3 学习笔记/04_AIGC/assets/03-sampler-recommend.png",
     "3 学习笔记/01_RAG/assets/16-langgraph-overview.png",
