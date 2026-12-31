@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 学习笔记/40_通讯/CAN.md",
+                "file": "7 常用命令/Conda.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "CAN"
+              "title": "Conda"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3 学习笔记/40_通讯/CAN.md",
+                "file": "7 常用命令/Conda.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,8 +190,8 @@
   },
   "active": "bd5c854ca4e37544",
   "lastOpenFiles": [
-    "3 学习笔记/40_通讯/RS-485.md",
     "3 学习笔记/40_通讯/CAN.md",
+    "3 学习笔记/40_通讯/RS-485.md",
     "3 学习笔记/50_Bleader/01_基础知识.md",
     "3 学习笔记/40_通讯",
     "公司/沃德科/杂.md",
